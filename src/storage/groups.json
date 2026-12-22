@@ -1,0 +1,20 @@
+[
+    {
+        "id": 1,
+        "name": "ИСТ-23-1",
+        "course": 3,
+        "students": 25
+    },
+    {
+        "id": 2,
+        "name": "ИСТ-23-2",
+        "course": 3,
+        "students": 22
+    },
+    {
+        "id": 3,
+        "name": "ИСТ-24-1",
+        "course": 2,
+        "students": 28
+    }
+]
